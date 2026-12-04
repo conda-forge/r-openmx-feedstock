@@ -1,4 +1,4 @@
-{% set version = "2.22.11" %}
+{% set version = "2.23.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/OpenMx_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/OpenMx/OpenMx_{{ version }}.tar.gz
-  sha256: 080b7ad204b6b810fd3b17803a3f7416a4346a0448abbc281b270824e9ecb62c
+  sha256: d5805423a2211ce218f5488a8d0234d0318d98614db0903b286608324cfc46bd
 
 build:
   number: 0
