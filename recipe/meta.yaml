@@ -3,7 +3,7 @@
 
 package:
   name: r-openmx
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d5805423a2211ce218f5488a8d0234d0318d98614db0903b286608324cfc46bd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
